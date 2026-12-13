@@ -11,7 +11,7 @@ function FAQContent_de({ images }) {
       <h2>Allgemein</h2>
       <b>Welche Minecraft-Versionen werden unterstützt?</b>
       <p>
-        Java Edition 1.12.2 bis 26.3, auswählbar unter <em>Einstellungen</em>. Steht Deine Version nicht in der Liste, nimm die nächstältere: Minecraft
+        Java Edition 1.12.2 bis 26.4, auswählbar unter <em>Einstellungen</em>. Steht Deine Version nicht in der Liste, nimm die nächstältere: Minecraft
         aktualisiert ältere Schematics und Kartendateien beim Laden. Blöcke, die es in der gewählten Version nicht gibt, werden in der Blockauswahl ausgeblendet.
       </p>
 

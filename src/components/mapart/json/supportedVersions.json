@@ -54,5 +54,9 @@
   "26_3": {
     "MCVersion": "26.3",
     "NBTVersion": 5023
+  },
+  "26_4": {
+    "MCVersion": "26.4",
+    "NBTVersion": 5136
   }
 }

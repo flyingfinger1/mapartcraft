@@ -12,7 +12,7 @@ function FAQContent_en({ images }) {
       <h2>General</h2>
       <b>Which Minecraft versions are supported?</b>
       <p>
-        Java Edition 1.12.2 up to 26.3, selectable under <em>Settings</em>. If your version is not listed, pick the closest older one: Minecraft upgrades older
+        Java Edition 1.12.2 up to 26.4, selectable under <em>Settings</em>. If your version is not listed, pick the closest older one: Minecraft upgrades older
         schematics and map files when it loads them. Blocks that do not exist in the selected version are hidden from the block selection.
       </p>
 
